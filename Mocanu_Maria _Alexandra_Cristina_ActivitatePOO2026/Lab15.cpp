@@ -111,14 +111,14 @@ int main() {
     cout << s1 << endl;
     cout << s2 << endl;
 
-    // Testare constructor de copiere
+    // Test constructor de copiere
     Student s3 = s1;
 
-    // Testare operator de atribuire
+    // Test operator de atribuire
     Student s4;
     s4 = s2;
 
-    // Testare operator relational
+    // Test operator relational
     if (s1 > s2) {
         cout << endl << "Primul student are media mai mare.";
     }
